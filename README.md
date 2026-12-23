@@ -8,6 +8,8 @@
 
 [![Packagist](https://img.shields.io/packagist/v/users-au/socialite-provider?style=flat-square)](https://packagist.org/packages/users-au/socialite-provider) [![Downloads](https://img.shields.io/packagist/dt/users-au/socialite-provider?style=flat-square)](https://packagist.org/packages/users-au/socialite-provider) [![PHPUnit tests](https://img.shields.io/badge/tests-PHPUnit-6C9BD2?style=flat-square)](#testing) [![MIT license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://opensource.org/licenses/MIT) [![Issues](https://img.shields.io/github/issues/Users-au/socialite-provider?style=flat-square)](https://github.com/Users-au/socialite-provider/issues) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](https://github.com/Users-au/socialite-provider/pulls)
 
+<img src="https://docs.users.au/images/integrations/socialite.svg" width="650" alt="Laravel Socialite sending the user to Users.au to sign in">
+
 </div>
 
 Connect Users.au to an existing Laravel Socialite authentication flow. Configure
